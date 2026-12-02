@@ -127,7 +127,7 @@ Menemukan bug? Laporkan lewat [Issues](../../issues).
 Jika aplikasi ini membantu pekerjaan Anda, dukungan Anda sangat berarti:
 
 - ☕ Donasi: `(https://saweria.co/Doniiskha)`
-- 📸 Instagram: `(https://www.instagram.com/doniiskha?evlk=MTZ1ZHY3Mm9xbTZ1OQ==)A`
+- 📸 Instagram: `(https://www.instagram.com/doniiskha?evlk=MTZ1ZHY3Mm9xbTZ1OQ==)`
 - ▶️ YouTube: `(https://www.youtube.com/channel/UCyGIusGTuunhb0fnEwb-H7Q)`
 
 ## 📄 Lisensi
